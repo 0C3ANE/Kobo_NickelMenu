@@ -28,7 +28,7 @@ Vous devez récupérer le fichier d'installation au format `.tgz`.
 
 1. Connectez votre liseuse Kobo à votre ordinateur avec le câble USB.
 2. Ouvrez le stockage interne de votre Kobo.
-3. Repérez le dossier `koreader`.
+3. Repérez le dossier `.kobo` (il peut être masqué : affichez les fichiers cachés).
 4. Copiez le fichier NickelMenu `.tgz` dans ce dossier.
 5. Éjectez proprement votre liseuse et déconnectez le câble USB.
 6. Laissez la liseuse effectuer l'installation, redémarrez si nécessaire
