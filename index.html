@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Reading Corner pour Kobo</title>
+<meta name="description" content="Un coin lecture cosy pour ta Kobo : challenge, journal, livres lus, pile à lire et statistiques, directement sur la liseuse. Téléchargement gratuit et guide d'installation.">
+<meta name="theme-color" content="#43203a">
+<meta property="og:title" content="My Reading Corner pour Kobo">
+<meta property="og:description" content="Ton challenge, ton journal, tes livres lus et ta pile à lire, directement sur ta liseuse.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23b8324f' d='M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13z'/></svg>">
+<style>
+@font-face{font-family:"Young Serif";src:url(polices/young-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(polices/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{color-scheme:light;--nuit:#43203a;--prune:#5b2d4d;--rose:#f8d3d5;--clair:#fff6f4;--lampe:#ffd88a;--cerise:#b8324f;--encre:#351a2e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--clair);color:var(--encre);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px;line-height:1.25}
+p{margin:.7em 0;max-width:62ch}img{display:block;max-width:100%;height:auto}
+a{color:var(--cerise);font-weight:700;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cerise);outline-offset:3px;border-radius:6px}
+code{font:.9em ui-monospace,Menlo,Consolas,monospace;background:var(--rose);padding:.12em .4em;border-radius:6px;overflow-wrap:anywhere}
+.band{padding-block:clamp(44px,6vw,84px)}.in{width:min(1160px,100% - 40px);margin-inline:auto}
+.hero{background:var(--nuit);color:#fff3ee;position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 48px;align-items:center;padding-top:48px}
+.hero p{font-size:19px}.hero a:not(.btn){color:var(--lampe)}.hero a:focus-visible{outline-color:#fff}
+.txt{padding-bottom:56px}.scene{align-self:end}.scene svg{overflow:visible;display:block;width:100%;height:auto}
+.btn{display:inline-block;background:var(--lampe);color:var(--encre);padding:15px 26px;border-radius:999px;text-decoration:none;font-size:18px;font-weight:800;margin:10px 0 4px}
+.btn:hover{background:#ffe5b0}.petit{font-size:15px!important}
+.vues{background:var(--rose)}.g3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:36px}
+figure{margin:0}.liseuse{background:#26232a;border-radius:16px;padding:12px 12px 34px;box-shadow:0 12px 0 -4px #e5b0b6}.liseuse img{border-radius:3px;width:100%}
+figcaption{margin-top:22px}figcaption p{margin:.3em 0 0}
+.nom{display:block}ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;counter-reset:e}
+li.e{counter-increment:e;display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px}
+li.e::before{content:counter(e);width:56px;height:56px;border-radius:50%;background:var(--cerise);color:#fff;font:26px/56px "Young Serif",Georgia,serif;text-align:center}
+li.e p:first-of-type{margin-top:.3em}
+.note{background:var(--rose);border-radius:16px;padding:16px 20px;margin-top:14px;max-width:66ch}.note p{margin:0}
+.docs{background:var(--prune);color:#fff3ee}.docs a{color:var(--lampe)}.docs a:focus-visible{outline-color:#fff}
+.docs ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}.docs li a{font-size:20px}.docs li p{margin:.2em 0 0}
+details{border-bottom:2px solid var(--rose)}summary{cursor:pointer;padding:16px 0;font-weight:800;font-size:18px}details p{margin:0 0 18px}
+.faq h2{margin-bottom:20px}
+footer{background:var(--nuit);color:#fff3ee;padding-block:34px}footer a{color:var(--lampe)}footer p{margin:.3em 0;max-width:80ch}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.txt{padding-bottom:8px}.docs ul,ol{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(4,76%);overflow-x:auto;gap:20px;padding-bottom:16px;scroll-snap-type:x proximity}.g3 figure{scroll-snap-align:start}}
+@media(max-width:480px){li.e{grid-template-columns:44px minmax(0,1fr);gap:14px}li.e::before{width:42px;height:42px;line-height:42px;font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="txt">
+<h1>Bienvenue dans <span class="nom">My Reading Corner</span></h1>
+<p>Installe-toi bien. Voici de quoi transformer ta Kobo en petit coin lecture : ton challenge, ton journal, tes livres lus et ta pile à lire, directement sur la liseuse.</p>
+<p>Tu trouveras ici le dossier <strong>.adds</strong> à ajouter à ta Kobo et toute la documentation pour l'installer.</p>
+<a class="btn" href="My_Reading_Corner_Kobo.zip" download>Télécharger le fichier .adds</a>
+<p class="petit">Gratuit, fichier zip de 5 Mo. Première fois ? <a href="#installer">Suis le guide d'installation</a>.</p>
+</div>
+<div class="scene">
+<svg viewBox="0 0 620 560" role="img" aria-label="Une Kobo affichant My Reading Corner, posée près d'une fenêtre avec une lampe, une tasse, des livres et un chat endormi">
+<defs>
+<linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b2450"/><stop offset="1" stop-color="#a84f74"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ffd88a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd88a" stop-opacity="0"/></radialGradient>
+<clipPath id="vitre"><path d="M60 480V200a170 170 0 0 1 340 0v280z"/></clipPath>
+</defs>
+<path d="M44 490V200a186 186 0 0 1 372 0v290z" fill="#7a4163"/>
+<g clip-path="url(#vitre)"><rect x="60" y="20" width="340" height="470" fill="url(#ciel)"/>
+<circle cx="140" cy="140" r="34" fill="#ffe9c2"/><circle cx="154" cy="130" r="30" fill="#38294f"/>
+<g fill="#ffe9c2"><circle cx="215" cy="80" r="3"/><circle cx="100" cy="225" r="2.5"/><circle cx="330" cy="120" r="3"/><circle cx="265" cy="150" r="2"/><circle cx="85" cy="300" r="2"/></g>
+<path d="M40 420q70-70 150-25t230-35v140H40z" fill="#6b335a"/><path d="M40 460q90-50 190-15t190-20v70H40z" fill="#4f2547"/></g>
+<path d="M225 30h10v460h-10zM60 270h340v9H60z" fill="#7a4163"/>
+<circle cx="510" cy="210" r="200" fill="url(#halo)"/>
+<path d="M506 235h10v245h-10z" fill="#2a1324"/><path d="M462 130h98l38 110H424z" fill="#ffd88a"/><path d="M530 130h30l38 110h-44z" fill="#f2b968"/><ellipse cx="511" cy="482" rx="48" ry="10" fill="#2a1324"/>
+<path d="M0 484h2600v76H0q-14 0-14-14v-48q0-14 14-14z" fill="#8c4a5f"/><path d="M-14 498q0-14 14-14h2600v10H0q-10 0-14 4z" fill="#b56a78"/>
+<g><rect x="26" y="452" width="150" height="32" rx="4" fill="#b8324f"/><rect x="38" y="422" width="130" height="30" rx="4" fill="#f8d3d5"/><rect x="30" y="394" width="138" height="28" rx="4" fill="#d98a5f"/><path d="M46 452v32M150 452v32M58 422v30M50 394v28" stroke="#43203a" stroke-opacity=".35" stroke-width="5"/></g>
+<g fill="#2a1324"><path d="M34 394c-4-44 38-62 76-54 40 8 58 30 54 54z"/><path d="M38 362l2-30 18 14 20-2 14-14 6 32c0 24-16 34-30 34s-30-12-30-34z"/><path d="M150 388c26 4 30 22 14 28-8 2-10-6-4-8 6-4-2-10-14-8z"/></g>
+<path d="M50 366q7 6 14 0M76 366q7 6 14 0" stroke="#f8d3d5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="322" cy="520" rx="146" ry="12" fill="#5e2c42"/>
+<rect x="196" y="150" width="252" height="366" rx="18" fill="#1e1b22"/><rect x="196" y="150" width="252" height="366" rx="18" fill="none" stroke="#4a4550" stroke-width="3"/>
+<image href="images/home.png" x="210" y="166" width="224" height="280"/><rect x="210" y="446" width="224" height="22" fill="#fff"/><text x="322" y="496" text-anchor="middle" fill="#918b98" font-family="Nunito,sans-serif" font-size="15" font-weight="700">kobo</text>
+<path d="M548 462h22a17 17 0 0 1 0 36h-22" fill="none" stroke="#fff3ee" stroke-width="9"/><path d="M474 446h80v44q0 28-28 28h-24q-28 0-28-28z" fill="#fff3ee"/><path d="M536 446h18v44q0 28-28 28h-8q18-8 18-28z" fill="#ecc9c9"/>
+<path d="M514 498c-16-12-20-18-20-25a10 10 0 0 1 20-3 10 10 0 0 1 20 3c0 7-4 13-20 25z" fill="#b8324f"/>
+<path d="M500 434q-10-14 0-26t0-26M524 434q-10-14 0-26t0-26" fill="none" stroke="#fff3ee" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+</svg>
+</div>
+</div></header>
+<main>
+<section class="band vues"><div class="in">
+<h2>Ce que tu auras sur ta liseuse</h2>
+<div class="g3" tabindex="0" role="group" aria-label="Aperçus des pages">
+<figure><div class="liseuse"><img src="images/challenge.png" width="804" height="1005" alt="Page Challenge : 14 livres lus sur 20, avec le détail mois par mois"></div><figcaption><h3>Ton challenge</h3><p>Un objectif pour l'année, un autre pour le mois, et un cœur rempli à chaque livre terminé.</p></figcaption></figure>
+<figure><div class="liseuse"><img src="images/journal.png" width="804" height="1005" alt="Page Journal : livres terminés avec étoiles et avis"></div><figcaption><h3>Ton journal</h3><p>Touche les étoiles pour noter un livre, puis écris ton avis et ta citation préférée.</p></figcaption></figure>
+<figure><div class="liseuse"><img src="images/read.png" width="804" height="1005" alt="Page Livres lus : couvertures classées par collection"></div><figcaption><h3>Tes livres lus</h3><p>Toutes tes couvertures, classées selon tes propres collections Kobo.</p></figcaption></figure>
+<figure><div class="liseuse"><img src="images/pal.png" width="804" height="1005" alt="Page Pile à lire : livres pas encore commencés, classés par collection"></div><figcaption><h3>Ta pile à lire</h3><p>Les livres de tes collections que tu n'as pas encore commencés, à trier par collection.</p></figcaption></figure>
+</div>
+<p class="petit">Aperçus réalisés avec des livres d'exemple.</p>
+</div></section>
+<section class="band" id="installer"><div class="in">
+<h2>L'installer en quatre étapes</h2>
+<p>Il te faut un ordinateur et le câble USB de ta Kobo. Une fois installé, tout fonctionne sur la liseuse.</p>
+<ol>
+<li class="e"><div><h3>Installe NickelMenu</h3><p>C'est le petit menu qui ouvrira ton coin lecture. Suis son <a href="https://pgaskin.net/NickelMenu/">guide officiel</a> : tu copies un fichier <code>KoboRoot.tgz</code> dans le dossier <code>.kobo</code>, puis tu éjectes la liseuse. Si tu l'as déjà, passe à la suite.</p>
+<div class="note"><p><strong>Vérifie d'abord ta version :</strong> dans les paramètres de la Kobo, ouvre les informations sur l'appareil. NickelMenu ne prend pas en charge le logiciel 5.x. Si ta version commence par 5, n'installe rien.</p></div></div></li>
+<li class="e"><div><h3>Télécharge et décompresse le zip</h3><p><a href="My_Reading_Corner_Kobo.zip" download>Télécharge le fichier</a> puis décompresse-le. Tu obtiens un dossier <code>.adds</code>. Sur Mac, il est caché : appuie sur <strong>Cmd + Maj + point</strong> pour l'afficher.</p></div></li>
+<li class="e"><div><h3>Copie-le sur ta Kobo</h3><p>Branche la liseuse et touche « Connecter ».</p><p><strong>Sur Windows :</strong> copie le dossier <code>.adds</code> à la racine de la Kobo et accepte la fusion des dossiers.</p>
+<p><strong>Sur Mac :</strong> ne remplace pas le dossier <code>.adds</code> déjà présent, tu perdrais ce qu'il contient. Ouvre-le, glisse dedans le dossier <code>reading-corner</code>, puis glisse le fichier <code>myreadingcorner</code> dans <code>.adds/nm</code>.</p></div></li>
+<li class="e"><div><h3>Redémarre et profite</h3><p>Éjecte la Kobo, puis redémarre-la. Un cœur apparaît en bas de l'écran : touche-le, puis choisis <strong>My Reading Corner</strong>. Active le Wi-Fi, car le navigateur de la Kobo en a besoin pour s'ouvrir.</p></div></li>
+</ol>
+</div></section>
+<section class="band docs"><div class="in">
+<h2>La documentation</h2>
+<ul>
+<li><a href="https://pgaskin.net/NickelMenu/">Installer NickelMenu</a><p>Le site officiel : téléchargement, installation et désinstallation.</p></li>
+<li><a href="https://github.com/pgaskin/NickelMenu/blob/master/res/doc">Personnaliser le menu</a><p>Toutes les options pour ajouter tes propres raccourcis (en anglais).</p></li>
+<li><a href="https://github.com/pgaskin/NickelMenu">NickelMenu sur GitHub</a><p>Le code du projet et les problèmes connus.</p></li>
+<li><a href="My_Reading_Corner_Kobo.zip" download>Le fichier .adds</a><p>My Reading Corner, version 13, à copier sur ta Kobo.</p></li>
+</ul>
+</div></section>
+<section class="band faq"><div class="in">
+<h2>Bon à savoir</h2>
+<details open><summary>Ma Kobo est-elle compatible ?</summary><p>My Reading Corner a été conçu et essayé sur une Kobo Clara BW. Il devrait s'adapter aux autres modèles sous logiciel 4.x, mais ils n'ont pas été testés.</p></details>
+<details><summary>Mes livres et mes données sont-ils en sécurité ?</summary><p>Ta bibliothèque Kobo est seulement lue, jamais modifiée. Tes notes, avis et objectifs restent sur ta liseuse, dans <code>.adds/reading-corner/data.json</code>. Rien n'est envoyé sur Internet. Pense à copier ce fichier de temps en temps pour garder une sauvegarde.</p></details>
+<details><summary>Comment le personnaliser ?</summary><p>Ouvre Settings pour changer tes objectifs, choisir les collections à ne pas compter, ou ne compter que les livres rangés dans une collection.</p></details>
+<details><summary>Comment mettre à jour ?</summary><p>Télécharge le nouveau zip et recommence l'étape 3. Sur Mac, ouvre <code>reading-corner</code> sur la Kobo et remplace les fichiers un par un : remplacer tout le dossier effacerait ton journal.</p></details>
+<details><summary>Comment le retirer ?</summary><p>Supprime le fichier <code>.adds/nm/myreadingcorner</code> et le dossier <code>.adds/reading-corner</code>, puis redémarre. Ton journal est dans ce dossier : copie <code>data.json</code> avant si tu veux le garder.</p></details>
+<details><summary>Et si quelque chose ne marche pas ?</summary><p>Vérifie que le Wi-Fi est activé et redémarre la liseuse. Si le problème continue, regarde s'il y a un fichier <code>erreur.txt</code> dans <code>.adds/reading-corner</code> : il indique ce qui bloque.</p></details>
+</div></section>
+</main>
+<footer><div class="in"><p>Bonne lecture, et à bientôt entre les pages.</p>
+<p class="petit">Projet personnel de <a href="https://github.com/0C3ANE">0C3ANE</a>, sans lien avec Rakuten Kobo ni NickelMenu. Installation à tes propres risques. <a href="licences.txt">Licences des bibliothèques utilisées</a>.</p></div></footer>
+</body>
+</html>
