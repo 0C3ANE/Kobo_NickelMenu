@@ -1,5 +1,0 @@
-experimental :menu_main_15505_icon :/mnt/onboard/.adds/reading-corner/coeur
-experimental :menu_main_15505_icon_active :/mnt/onboard/.adds/reading-corner/coeur
-menu_item :main :My Reading Corner :cmd_output :9500:quiet:/mnt/onboard/.adds/reading-corner/app start
-  chain_success :nickel_browser :modal:http://127.0.0.1:8765/
-menu_item :main :Sudoku :nickel_extras :sudoku
